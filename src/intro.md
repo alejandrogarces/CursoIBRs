@@ -57,8 +57,8 @@ A los estudiantes que finalicen el diplomado se les otorgará el certificado cor
 ## Temario
 
 - [ ] Introducción a los sistemas dominados por inversores + Instalacion PSCAD, circuito RLC
-- [ ] Conmutación de linea vs forzada. Puente de diodos: Puente de diodos trifásico|
-- [ ]  Modulación por ancho de pulsos
+- [ ] Conmutación de linea vs forzada. Puente de diodos: Puente de diodos trifásico
+- [ ] Modulación por ancho de pulsos
 - [ ] La transformacion de Park
 - [ ] El PLL
 - [ ] Sintonizacion de controles PI
@@ -71,13 +71,10 @@ A los estudiantes que finalicen el diplomado se les otorgará el certificado cor
 - [ ] FACTs y HVDC
 - [ ] Pruebas sobre convertidores formadores de red
 - [ ] Controles de area amplia
-- [ ] Clase de ajuste 
-- [ ] Clase de ajuste
 - [ ] Contextualización de los sistemas de protección|
 - [ ] Principales funciones de protección
 - [ ] Retos de la protección de sistemas de potencia con IBRs
 - [ ] Algunas soluciones actuales para la protección de sistemas de potencia con IBRs
-- [ ] Clase final    
 
 ## Profesores
 
