@@ -1,0 +1,9 @@
+[book]
+title = "ControlIBRs"
+authors = ["Alejandro Garces"]
+language = "es"
+src = "src"
+[output.html]
+mathjax-support = true
+default-theme = "light"
+preferred-dark-theme = "light"
