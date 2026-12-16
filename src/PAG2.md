@@ -3,7 +3,7 @@
 El estudio de estabilidad en redes con alta penetración de inversores requiere herramientas de simulación adaptadas a la escala temporal de los fenómenos observados:
 
 * **Simulaciones RMS (Root Mean Square / Fasoriales)**: Promedian las dinámicas rápidas mediante fasores en la frecuencia fundamental, empleando ecuaciones algebraicas con pasos de integración en milisegundos. Son computacionalmente eficientes e ideales para estudios de gran extensión geográfica a baja frecuencia (<10 Hz). No obstante, pierden precisión ante transitorios rápidos e interacciones de control como las del PLL.
-* **Simulaciones EMT (Electromagnetic Transients)**: Resuelven ecuaciones diferenciales detalladas en el dominio del tiempo con pasos de microsegundos ($2\,\mu\text{s} - 50\,\mu\text{s}$). Capturan conmutaciones PWM, sobretensiones, fallas severas e interacciones armónicas complejas, a costa de un elevado requerimiento computacional.
+* **Simulaciones EMT (Electromagnetic Transients)**: Resuelven ecuaciones diferenciales detalladas en el dominio del tiempo con pasos de microsegundos ($$2\,\mu\text{s} - 50\,\mu\text{s}$$). Capturan conmutaciones PWM, sobretensiones, fallas severas e interacciones armónicas complejas, a costa de un elevado requerimiento computacional.
 
 Ambos enfoques son complementarios: el análisis RMS otorga la visión sistémica global, mientras que el análisis EMT permite inspeccionar en detalle las zonas críticas del sistema.
 
